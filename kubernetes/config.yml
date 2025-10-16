@@ -1,0 +1,10 @@
+kind: Cluster
+apiVersion: kind.x-k8s.io/v1alpha4
+name: demo
+nodes:
+  # Nodo Maestro (Control Plane)
+  - role: control-plane
+  # Nodo Trabajador 1
+  - role: worker
+  # Nodo Trabajador 2
+  - role: worker
